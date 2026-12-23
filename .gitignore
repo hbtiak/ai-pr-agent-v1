@@ -1,0 +1,27 @@
+# 1. Secrets & Local Environment (CRITICAL - never commit tokens/API keys)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# 2. Python Virtual Environments & Bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# 3. IDE & OS Files (IntelliJ / VS Code / Windows)
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 4. Local Logs & Temporary Test Artifacts
+*.log
+tmp/
